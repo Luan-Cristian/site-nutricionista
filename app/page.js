@@ -1,5 +1,6 @@
 import BotaoAgendar from "./componentes/BotaoAgendar";
 import ListaServicos from "./componentes/ListaServicos";
+import Prato from "./componentes/Prato";
 
 export default function Inicio() {
   return (
@@ -10,7 +11,7 @@ export default function Inicio() {
           <p>Acompanhamento nutricional com um plano que respeita seu gosto, seus horários e seu bolso.</p>
           <BotaoAgendar />
         </div>
-        <div className="prato" role="img" aria-label="Prato dividido entre verduras, proteínas e carboidratos" />
+        <Prato />
       </section>
       <section>
         <h2>Como posso te ajudar</h2>
