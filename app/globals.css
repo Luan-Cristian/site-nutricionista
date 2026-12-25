@@ -42,3 +42,24 @@ h1 { text-wrap: balance; }
 .legenda span:nth-child(3)::before { background: var(--manga); }
 @media (max-width: 720px) { .figura > div { max-width: 280px; } }
 .topo { color: var(--tinta); }
+.faixa { overflow: hidden; background: var(--tinta); color: #fff; padding: 1rem 0; border-radius: 999px; }
+.trilho { display: flex; width: max-content; animation: correr 25s linear infinite; }
+.trilho ul { display: flex; list-style: none; }
+.trilho li { white-space: nowrap; font-weight: 600; }
+.trilho li::after { content: "•"; margin: 0 1.5rem; color: var(--manga); }
+@keyframes correr { to { transform: translateX(-25%); } }
+@media (prefers-reduced-motion: reduce) { .trilho { animation: none; } }
+.cartao { max-width: 640px; background: #fff; border-radius: 24px; padding: 2rem; box-shadow: 0 20px 50px #1735271a; }
+.cartao > * + * { margin-top: 1rem; }
+.cartao ul { list-style: none; }
+.cartao .botao { display: inline-block; }
+.passo { color: var(--folha); font-weight: 600; }
+.opcoes { display: flex; flex-wrap: wrap; gap: .75rem; }
+button { font: inherit; color: inherit; cursor: pointer; background: none; }
+.opcoes button { border: 2px solid var(--folha); border-radius: 999px; padding: .6rem 1.2rem; }
+.opcoes button:hover { background: var(--folha); color: #fff; }
+.voltar { display: block; border: 0; text-decoration: underline; }
+button:focus-visible, summary:focus-visible { outline: 3px solid var(--beterraba); outline-offset: 3px; }
+details { border-top: 2px solid #17352722; padding: 1rem 0; }
+summary { cursor: pointer; font-weight: 600; }
+details p { margin-top: .5rem; }
